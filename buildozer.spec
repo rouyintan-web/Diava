@@ -5,7 +5,7 @@ package.domain = com.dauovi
 source.dir = .
 source.include_exts = py,png,jpg,jpeg,kv,atlas
 version = 3.0.0
-requirements = python3==3.12.10,kivy
+requirements = python3==3.12.10,hostpython3==3.12.10,kivy
 orientation = portrait
 fullscreen = 0
 android.permissions =
